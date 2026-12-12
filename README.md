@@ -1,30 +1,40 @@
-# ySkills ✳️
+![ySkills](assets/yskills-banner.png)
 
-**Less repetition. More thinking. Better design.**
+# Skills for Designers and Engineers
 
-An open collection of AI skills crafted for UI/UX designers, product designers, researchers, developers and anyone who cares about building better digital experiences.
+A growing collection of AI skills for people who design and build digital products.
 
-Born from real design challenges, personal experiments and a curiosity about how AI can help us become better designers.
+I started building these skills for myself. Some came from repetitive tasks I wanted to automate. Others came from design problems I wanted to approach more thoughtfully. A few simply came from curiosity.
 
-## What's inside?
+**I believe AI should give us more time to think, explore and make better decisions.**
 
-- UX thinking and design strategy
-- UI and interaction design
-- Prototyping and design exploration
-- Edge cases and accessibility
-- Design systems and patterns
-- UX research and synthesis
-- Creative and visual exploration
-- Design workflows and productivity
+The more I work with AI, the more I appreciate the importance of human judgment, creativity, taste and understanding the people we're designing for.
 
-## Built to be shared
+These skills are an extension of how I think and work as a designer. I'm sharing them in the hope that you'll find them useful, adapt them to your own workflow and perhaps build something better.
 
-Agent-agnostic, reusable and continuously evolving. Feel free to explore, adapt and contribute.
+## Available skills
 
-If you find something useful, give this repo a ⭐.
+### Lottie Optimizer
+
+Make your Lottie animations smaller while preserving their visual quality.
+
+- Identify unused layers and unnecessary assets.
+- Reduce JSON file size.
+- Compare original and optimized animations side by side.
+- Export optimized JSON and `.lottie` files.
+
+[Download Lottie Optimizer](skills/productivity/lottie-optimizer/lottie-optimizer.skill?raw=true)
+
+## Getting started
+
+Download a skill and import it into your preferred AI agent. If your agent uses skill folders, extract the package and add the folder containing `SKILL.md` to its skills directory.
+
+Then simply describe what you want to achieve.
+
+> Optimize this Lottie animation and show me a side-by-side comparison before I use it in production.
 
 ---
 
-Crafted with curiosity by [Yasi](https://github.com/bestofyasi).
-
 **Built for myself. Shared with everyone.**
+
+[MIT License](LICENSE)

@@ -14,21 +14,12 @@ These skills are an extension of how I think and work as a designer. I'm sharing
 
 ## Available skills
 
-### Beyond the Happy Path
-
-Challenge assumptions, spot where a user journey can break, and decide what to test before you build.
-
-[Download Beyond the Happy Path](skills/ux-strategy/beyond-the-happy-path/beyond-the-happy-path.skill?raw=true)
-
-### Lottie Optimizer
-
-Reduce Lottie file size, compare animations side by side, and export optimized JSON or `.lottie` files.
-
-[Download Lottie Optimizer](skills/productivity/lottie-optimizer/lottie-optimizer.skill?raw=true)
+- **[Beyond the Happy Path](skills/ux-strategy/beyond-the-happy-path/beyond-the-happy-path.skill?raw=true)** - Challenge assumptions and spot where a user journey could break before you build.
+- **[Lottie Optimizer](skills/productivity/lottie-optimizer/lottie-optimizer.skill?raw=true)** - Shrink Lottie files and compare the original and optimized animations side by side.
 
 ## Getting started
 
-Download a skill and import it into your preferred AI agent. If your agent uses skill folders, extract the package and add the folder containing `SKILL.md` to its skills directory.
+Select a skill name above to download it, then import it into your preferred AI agent. If your agent uses skill folders, extract the package and add the folder containing `SKILL.md` to its skills directory.
 
 Then simply describe what you want to achieve.
 

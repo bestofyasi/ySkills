@@ -1,2 +1,4 @@
 /assets/*
 !/assets/yskills-banner.png
+
+.DS_Store

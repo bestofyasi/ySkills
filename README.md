@@ -14,6 +14,12 @@ These skills are an extension of how I think and work as a designer. I'm sharing
 
 ## Available skills
 
+### Beyond the Happy Path
+
+Challenge assumptions, spot where a user journey can break, and decide what to test before you build.
+
+[Download Beyond the Happy Path](skills/ux-strategy/beyond-the-happy-path/beyond-the-happy-path.skill?raw=true)
+
 ### Lottie Optimizer
 
 Make your Lottie animations smaller while preserving their visual quality.

@@ -22,12 +22,7 @@ Challenge assumptions, spot where a user journey can break, and decide what to t
 
 ### Lottie Optimizer
 
-Make your Lottie animations smaller while preserving their visual quality.
-
-- Identify unused layers and unnecessary assets.
-- Reduce JSON file size.
-- Compare original and optimized animations side by side.
-- Export optimized JSON and `.lottie` files.
+Reduce Lottie file size, compare animations side by side, and export optimized JSON or `.lottie` files.
 
 [Download Lottie Optimizer](skills/productivity/lottie-optimizer/lottie-optimizer.skill?raw=true)
 
